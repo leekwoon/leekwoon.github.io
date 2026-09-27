@@ -14,17 +14,6 @@
 #     image: projects/scots/thumbnail.png
 
 publications:
-  - title: "Robust Path Attribution in Piecewise Linear Neural Networks via Dummy-Constrained Optimization"
-    authors:
-      - Soyeon Kim*
-      - Seongwoo Lim*
-      - Kyowoon Lee
-      - Jaesik Choi
-    venue: Preprint
-    status: Coming Soon
-    # paper_url:
-    # github_url:
-    image: projects/dcapm/thumbnail.png
   - title: "Refining Compositional Diffusion for Reliable Long-Horizon Planning"
     authors:
       - Kyowoon Lee
