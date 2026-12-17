@@ -14,6 +14,15 @@
 #     image: projects/scots/thumbnail.png
 
 publications:
+  - title: "Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning"
+    authors:
+      - Kyowoon Lee
+      - Haedong Jeong
+    venue: ICLR 2027
+    status: Coming Soon
+    # paper_url:
+    # github_url:
+    image: projects/maxcd/thumbnail.png
   - title: "Refining Compositional Diffusion for Reliable Long-Horizon Planning"
     authors:
       - Kyowoon Lee
