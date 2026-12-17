@@ -40,8 +40,7 @@ publications:
       - Kyowoon Lee
       - Jaesik Choi
     venue: NeurIPS 2026
-    status: Coming Soon
-    # paper_url:
+    paper_url: https://openreview.net/pdf?id=MCPaZwUbx2
     # github_url:
     image: projects/prism/thumbnail.png
   - title: "Diffusion Integrated Gradients: Controllable Path Generation for Flexible Feature Attribution"
