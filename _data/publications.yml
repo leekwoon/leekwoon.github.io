@@ -22,7 +22,7 @@ publications:
     status: Coming Soon
     # paper_url:
     # github_url:
-    image: projects/maxcd/thumbnail.png
+    image: projects/maxcd/thumbnail.gif
   - title: "Refining Compositional Diffusion for Reliable Long-Horizon Planning"
     authors:
       - Kyowoon Lee
