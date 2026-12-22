@@ -19,7 +19,7 @@ publications:
       - Kyowoon Lee
       - Haedong Jeong
     venue: ICLR 2027
-    paper_url: https://openreview.net/forum?id=POJ7IYMTqS
+    paper_url: https://arxiv.org/abs/2612.34797
     github_url: https://github.com/leekwoon/maxcd
     project_url: https://max-comp-diffusion.github.io/
     image: projects/maxcd/thumbnail.gif
